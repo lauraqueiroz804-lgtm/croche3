@@ -1,0 +1,479 @@
+
+/* ===== CONFIGURAÇÕES GERAIS ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f2ed;
+    color: #000000;
+}
+
+/* ===== CABEÇALHO ===== */
+
+header {
+    background-color: #11114e;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    color: white;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.logo img {
+    height: 72px;
+    width: auto;
+    display: block;
+}
+
+/* Barra de pesquisa */
+
+header input {
+    width: 50%;
+    max-width: 650px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    outline: none;
+    font-size: 20px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+/* Usuário */
+
+header > img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-left: 0;
+}
+
+header p {
+    margin-left: -10px;
+    white-space: nowrap;
+}
+
+/* ===== MENU ===== */
+
+nav {
+    padding: 10px;
+    font-size: 13px;
+}
+
+a {
+    text-decoration: none;
+    color: #11114e;
+    text-transform: uppercase;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    letter-spacing: 0.5px;
+}
+
+a:first-of-type {
+    margin-left: 25px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.v,
+.v1,
+.v2 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    padding: 0 10px;
+    background-color: #17134d;
+    color: white;
+    text-decoration: none;
+    white-space: nowrap;
+    border-radius: 10px;
+    transition: width 0.3s;
+}
+
+.v {
+    width: 150px;
+}
+
+.v:hover {
+    width: 200px;
+}
+
+.v1 {
+    width: 150px;
+}
+
+.v1:hover {
+    width: 200px;
+}
+
+.v2 {
+    width: 160px;
+}
+
+.v2:hover {
+    width: 210px;
+}
+
+/* ===== BANNER ===== */
+
+.banner {
+    position: relative;
+    width: 100%;
+    height: clamp(220px, 30vw, 480px);
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #f4f2ed;
+}
+
+.banner-conteudo {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease;
+}
+
+.banner-conteudo img {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.banner button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    background: #17134d;
+    color: white;
+    border: none;
+    padding: 12px 15px;
+    cursor: pointer;
+    font-size: 22px;
+}
+
+.banner .anterior {
+    left: 12px;
+}
+
+.banner .proximo {
+    right: 12px;
+}
+
+/* ===== TEXTOS SOBRE O CROCHÊ ===== */
+
+.texto {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 25px 30px 150px;
+}
+
+.texto1 {
+    background: #fff;
+    border-radius: 16px;
+    padding: 16px;
+    text-align: center;
+    align-items: center;
+    gap: 15px;
+}
+
+h2 {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: normal;
+    margin: 12px 0 25px;
+}
+
+h3::first-letter {
+    font-size: 200%;
+    color: #17134d;
+}
+
+/* ===== PRODUTOS AMIGURUMI ===== */
+
+main {
+    background-color: #e4ddcb;
+}
+
+.produtos1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 25px 30px 150px;
+}
+
+.card1 {
+    background: #fff;
+    border-radius: 16px;
+    padding: 16px;
+    text-align: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.card1 img {
+    width: 180px;
+    min-width: 0;
+    max-width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.card1 p {
+    font-size: 12px;
+    color: #333;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #17134d;
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    padding: 7px;
+    width: 100%;
+    max-width: 300px;
+    height: 36px;
+    line-height: 22px;
+    text-align: center;
+    cursor: pointer;
+}
+
+/* ===== PRODUTOS LINHAS ===== */
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 0 25px 15px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 16px;
+    padding: 12px;
+    text-align: center;
+    min-width: 0;
+}
+
+.card img {
+    width: 100%;
+    max-width: 300px;
+    height: 300px;
+    object-fit: contain;
+    margin-bottom: 8px;
+}
+
+.card h5 {
+    font-size: 30px;
+}
+
+.card p {
+    font-size: 22px;
+    color: #222;
+    line-height: 16px;
+}
+
+.card h2 {
+    color: black;
+    font-size: 20px;
+    margin: 3px 0 8px;
+}
+
+.card button {
+    background-color: #17134d;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 7px;
+    width: 100%;
+    max-width: 300px;
+    height: 36px;
+    font-weight: bold;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+/* ===== EFEITOS DOS BOTÕES ===== */
+
+.card button:hover,
+.botao:hover {
+    background-color: #302b75;
+    transition: 0.3s;
+}
+
+/* ===== RODAPÉ ===== */
+
+footer {
+    background-color: #17134d;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    font-size: 13px;
+    margin-top: 10px;
+    gap: 12px;
+}
+
+footer img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+/* ===== TABLETS ===== */
+
+@media (max-width: 900px) {
+    .produtos,
+    .produtos1 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .texto {
+        gap: 15px;
+        padding: 20px;
+    }
+
+    header {
+        padding: 0 15px;
+    }
+
+    header input {
+        width: 45%;
+        font-size: 16px;
+    }
+}
+
+/* ===== CELULARES ===== */
+
+@media (max-width: 600px) {
+
+    header {
+        height: 75px;
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .logo img {
+        height: 50px;
+    }
+
+    header input {
+        width: 45%;
+        min-width: 0;
+        font-size: 12px;
+        padding: 9px 5px;
+    }
+
+    header > img {
+        width: 35px;
+        height: 35px;
+    }
+
+    header p {
+        font-size: 11px;
+        margin-left: -5px;
+    }
+
+    .banner {
+        height: 180px;
+    }
+
+    .banner button {
+        font-size: 15px;
+        padding: 8px 10px;
+    }
+
+    .texto {
+        grid-template-columns: 1fr;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .produtos,
+    .produtos1 {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .card img {
+        height: 180px;
+    }
+
+    .card button {
+        width: 100%;
+    }
+
+    .card1 img {
+        height: 150px;
+    }
+
+    .botao {
+        font-size: 10px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+}
+
+/* ===== CELULARES PEQUENOS ===== */
+
+@media (max-width: 380px) {
+
+    header {
+        padding: 8px;
+        gap: 5px;
+    }
+
+    .logo img {
+        height: 42px;
+    }
+
+    header input {
+        font-size: 10px;
+    }
+
+    header > img {
+        width: 30px;
+        height: 30px;
+    }
+
+    header p {
+        font-size: 9px;
+    }
+
+    .produtos,
+    .produtos1 {
+        grid-template-columns: 1fr;
+    }
+}
